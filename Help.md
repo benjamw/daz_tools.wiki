@@ -1,3 +1,5 @@
+## Opening more than one tab at a time
+
 If only one page is opening when "Open in..." is clicked, the most likely cause is that pop-ups are blocked.
 
 To disable the pop-up blocker in Chrome on a per page basis:
@@ -9,3 +11,10 @@ To disable the pop-up blocker in Chrome on a per page basis:
 6. enable all pop-ups for the tools page
 
 Pop-ups are not blocked by default in Firefox, so it should work just fine there.
+
+
+## "Open in ..." is disabled
+
+When entering products in anything other than `numeric` mode, the "Open in ..." buttons will be disabled. To open those products up in their tabs, a SKU ID will have to be entered for those products that aren't in `numeric` mode.
+
+If you manually switch the mode to `numeric`, only the products that are entered in as SKU IDs will be opened.
