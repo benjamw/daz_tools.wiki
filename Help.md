@@ -1,6 +1,6 @@
 If only one page is opening when "Open in..." is clicked, the most likely cause is that pop-ups are blocked.
 
-To disable the pop-up blocker in chrome on a per page basis:
+To disable the pop-up blocker in Chrome on a per page basis:
 1. with multiple products listed in the lists box
 2. click on the "Open in..." button
 3. wait for the one page to open
