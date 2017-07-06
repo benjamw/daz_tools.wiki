@@ -15,6 +15,6 @@ Pop-ups are not blocked by default in Firefox, so it should work just fine there
 
 ## "Open in ..." is disabled
 
-When entering products in anything other than `numeric` mode, the "Open in ..." buttons will be disabled. To open those products up in their tabs, a SKU ID will have to be entered for those products that aren't in `numeric` mode.
+When entering products in anything other than `Use Numbers` mode, the "Open in ..." buttons will be disabled. To open those products in their tabs, a SKU ID will have to be entered for those products that aren't entered as SKU IDs.
 
-If you manually switch the mode to `numeric`, only the products that are entered in as SKU IDs will be opened.
+If you manually switch the mode to `Use Numbers`, only the products that are entered as SKU IDs will be opened.
